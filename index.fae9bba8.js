@@ -1,0 +1,2 @@
+var r,e=document.querySelector("ul");function t(r){return Number(r.replace(/[$,]/g,""))}(r=Array.from(e.querySelectorAll("li"))).sort(function(r,e){var a=t(r.dataset.salary);return t(e.dataset.salary)-a}),e.innerHTML="",r.forEach(function(r){return e.appendChild(r)}),console.log(Array.from(e.querySelectorAll("li")).map(function(r){return{name:r.textContent.trim(),position:r.dataset.position,salary:t(r.dataset.salary),age:Number(r.dataset.age)}}));
+//# sourceMappingURL=index.fae9bba8.js.map
